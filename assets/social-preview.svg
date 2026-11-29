@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title description">
+  <title id="title">Folio — A virtual bookshelf and PDF reader</title>
+  <desc id="description">Browse a colorful 3D bookshelf and read PDFs in your browser.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101820"/>
+      <stop offset="1" stop-color="#17252e"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#74d6c6" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#74d6c6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shelf" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f0b86a"/>
+      <stop offset="1" stop-color="#e78b62"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f0b86a"/>
+      <stop offset="1" stop-color="#74d6c6"/>
+    </linearGradient>
+    <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.8">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dy="16"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1280" height="640" fill="url(#background)"/>
+  <circle cx="1020" cy="315" r="430" fill="url(#glow)"/>
+  <g fill="none" stroke="#74d6c6" stroke-opacity=".13">
+    <circle cx="1000" cy="320" r="235"/>
+    <circle cx="1000" cy="320" r="295"/>
+    <circle cx="1000" cy="320" r="355"/>
+  </g>
+  <g transform="translate(104 170)">
+    <rect width="100" height="100" rx="22" fill="#17252e" stroke="#344853" stroke-width="2"/>
+    <path d="M17 70h66v7H17z" fill="url(#shelf)"/>
+    <rect x="24" y="33" width="12" height="34" rx="3" fill="#e88d67"/>
+    <rect x="39" y="25" width="15" height="42" rx="3" fill="#77c9c0"/>
+    <rect x="57" y="30" width="12" height="37" rx="3" fill="#e8c077"/>
+    <rect x="72" y="21" width="11" height="46" rx="3" fill="#a795d5"/>
+    <path d="M27 39h6M42 32h9M60 37h6M75 28h5" stroke="#fff4df" stroke-linecap="round" opacity=".62"/>
+    <path d="M20 82h60" stroke="#74d6c6" stroke-width="2" stroke-linecap="round" opacity=".75"/>
+  </g>
+  <text x="226" y="238" fill="#f3f0e8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="76" font-weight="750" letter-spacing="-3">folio</text>
+  <rect x="230" y="261" width="190" height="4" rx="2" fill="url(#accent)"/>
+  <text x="230" y="306" fill="#a6b5ba" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="650" letter-spacing="3">PDF LIBRARY</text>
+  <text x="108" y="382" fill="#f3f0e8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="38" font-weight="650">Your bookshelf,</text>
+  <text x="108" y="430" fill="#f3f0e8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="38" font-weight="650">reimagined in 3D.</text>
+  <text x="110" y="478" fill="#a6b5ba" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20">Browse, open, and read PDFs in your browser.</text>
+  <g transform="translate(108 526)" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <rect width="130" height="38" rx="19" fill="#26343a"/>
+    <text x="65" y="25" fill="#d5e6df" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="1">BROWSE</text>
+    <rect x="145" width="105" height="38" rx="19" fill="#26343a" stroke="#3a5b5a"/>
+    <text x="197" y="25" fill="#9be0d2" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="1">READ</text>
+    <rect x="265" width="115" height="38" rx="19" fill="#26343a"/>
+    <text x="322" y="25" fill="#f0b86a" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="1">FOCUS</text>
+  </g>
+  <g filter="url(#shadow)" transform="translate(700 134) rotate(3 250 200)">
+    <rect x="0" y="0" width="470" height="370" rx="24" fill="#17252e" stroke="#3a5158" stroke-width="2"/>
+    <path d="M0 24Q0 0 24 0h422q24 0 24 24v44H0z" fill="#1e3038"/>
+    <circle cx="28" cy="34" r="5" fill="#e78b62"/>
+    <circle cx="48" cy="34" r="5" fill="#e8c077"/>
+    <circle cx="68" cy="34" r="5" fill="#77c9c0"/>
+    <text x="98" y="39" fill="#91a5a9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">MY LIBRARY</text>
+    <text x="30" y="105" fill="#f3f0e8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">A shelf of stories</text>
+    <text x="30" y="131" fill="#8fa3a8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">Your PDFs, ready to explore</text>
+    <g transform="translate(28 166)">
+      <rect x="0" y="0" width="124" height="142" rx="10" fill="#24373d"/>
+      <rect x="138" y="0" width="124" height="142" rx="10" fill="#24373d"/>
+      <rect x="276" y="0" width="124" height="142" rx="10" fill="#24373d"/>
+      <rect x="14" y="14" width="96" height="90" rx="5" fill="#d8906b"/>
+      <circle cx="62" cy="58" r="26" fill="#f1bf79" opacity=".88"/>
+      <path d="M34 87q28-45 56 0z" fill="#52766f"/>
+      <rect x="152" y="14" width="96" height="90" rx="5" fill="#709e95"/>
+      <path d="M177 85l23-46 28 46z" fill="#e9c27d"/>
+      <circle cx="222" cy="42" r="11" fill="#f0b86a"/>
+      <rect x="290" y="14" width="96" height="90" rx="5" fill="#887caa"/>
+      <path d="M309 87v-37l29-21 29 21v37z" fill="#d9b685"/>
+      <path d="M300 88h76" stroke="#efb379" stroke-width="5" stroke-linecap="round"/>
+      <text x="14" y="126" fill="#d9e0db" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">THE QUIET ATLAS</text>
+      <text x="152" y="126" fill="#d9e0db" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">COASTLINES</text>
+      <text x="290" y="126" fill="#d9e0db" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">GARDEN NOTES</text>
+    </g>
+  </g>
+  <g filter="url(#shadow)" transform="translate(890 405) rotate(-5 155 94)">
+    <rect width="310" height="184" rx="16" fill="#f3f0e8"/>
+    <rect x="0" y="0" width="14" height="184" rx="7" fill="url(#shelf)"/>
+    <text x="40" y="39" fill="#687a7b" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">NOW READING</text>
+    <text x="40" y="72" fill="#26363a" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">The Quiet Atlas</text>
+    <path d="M42 98h224M42 114h194M42 130h216M42 146h162" stroke="#b8c2bd" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="263" cy="153" r="18" fill="#74bfb3"/>
+    <path d="M259 144l10 9-10 9z" fill="#173039"/>
+  </g>
+</svg>
