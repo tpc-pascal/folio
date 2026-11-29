@@ -8,6 +8,11 @@ vX.Y.Z` to cut a release.
 
 ## [Unreleased]
 
+## [v0.0.1] - 2026-11-09
+
+First release of **folio**, a complete rebuild of the former `libracal` project
+with a clean, focused history and a professional layout.
+
 ### Added
 
 - Add an annotated SemVer release script and a GitHub Actions workflow that
@@ -34,8 +39,3 @@ vX.Y.Z` to cut a release.
 
 - The previous inline CSS/HTML/JS blobs and the ad-hoc repository-keepalive
   workflow.
-
-## [v1.0.0] - 2026-10-21
-
-First release of **folio**, a complete rebuild of the former `libracal` project
-with a clean, focused history and a professional layout.
