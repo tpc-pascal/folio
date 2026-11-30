@@ -6,13 +6,13 @@
   <a href="https://github.com/tpc-pascal/folio/stargazers"><img src="https://img.shields.io/github/stars/tpc-pascal/folio?label=Stars" alt="Stars"></a>
   <a href="https://github.com/tpc-pascal/folio/releases"><img src="https://img.shields.io/github/v/release/tpc-pascal/folio" alt="Release"></a>
   <a href="https://github.com/tpc-pascal/folio/actions/workflows/ci.yml"><img src="https://github.com/tpc-pascal/folio/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://huggingface.co/spaces/tpc-pascal/folio"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Space-Folio-yellow" alt="Hugging Face Space"></a>
+  <a href="https://tpc-pascal-folio.hf.space"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Space-Folio-yellow" alt="Hugging Face Space"></a>
 </p>
 
 > PDF files and cover images added to a GitHub Release are synchronized to the public Folio Space. Do not upload private documents unless you intend to share them there.
 
 Folio turns a folder of PDFs into an interactive 3D bookshelf in your browser.
-Run it locally or visit the [hosted Folio Space](https://huggingface.co/spaces/tpc-pascal/folio).
+Run it locally or visit the [hosted Folio Space](https://tpc-pascal-folio.hf.space).
 
 ## Library
 
@@ -41,7 +41,7 @@ python hf/app.py
 Open <http://localhost:7860>. Add PDF files to `books/` and optional matching
 cover images to `images/`, then restart the app to load the library.
 
-Prefer the hosted version? Open the [Folio Hugging Face Space](https://huggingface.co/spaces/tpc-pascal/folio).
+Prefer the hosted version? Open the [Folio Hugging Face Space](https://tpc-pascal-folio.hf.space).
 
 ## Releases
 
