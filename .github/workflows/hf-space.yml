@@ -68,6 +68,14 @@ jobs:
           rm -rf $TEMP_DIR
           mkdir -p $TEMP_DIR
           cp -r hf/. $TEMP_DIR/
+          for asset in books images; do
+            if [ -d "$asset" ]; then
+              cp -r "$asset" "$TEMP_DIR/"
+              echo "Copied $asset/ into the Space payload"
+            else
+              echo "Warning: '$asset/' missing — the deployed bookshelf will be empty."
+            fi
+          done
           cd $TEMP_DIR
 
           git config --global init.defaultBranch main

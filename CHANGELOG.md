@@ -8,6 +8,11 @@ vX.Y.Z` to cut a release.
 
 ## [Unreleased]
 
+### Fixed
+
+- Ship the extracted `books/` and `images/` release assets to the Space so the
+  deployed bookshelf is no longer empty.
+
 ## [v0.0.1] - 2026-11-09
 
 First release of **folio**, a complete rebuild of the former `libracal` project
