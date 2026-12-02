@@ -49,12 +49,20 @@ jobs:
           TAG=$(gh release list --limit 1 --json tagName --jq '.[0].tagName')
           if [ -n "$TAG" ]; then
             echo "Latest release found: $TAG. Downloading assets..."
-            gh release download "$TAG" --clobber 2>/dev/null || true
+            for attempt in $(seq 1 6); do
+              gh release download "$TAG" --clobber 2>/dev/null || true
+              if [ -f "materials.zip" ]; then
+                break
+              fi
+              echo "materials.zip not available yet (attempt $attempt/6); retrying in 10s..."
+              sleep 10
+            done
             if [ -f "materials.zip" ]; then
               unzip -o materials.zip
               echo "Extracted assets from materials.zip in release: $TAG"
             else
-              echo "Warning: 'materials.zip' not found in this release. Skipping extraction."
+              echo "materials.zip missing from release $TAG — refusing to deploy an empty bookshelf" >&2
+              exit 1
             fi
           else
             echo "No release found, skipping asset download"

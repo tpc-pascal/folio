@@ -11,5 +11,7 @@ def test_space_deploy_ships_the_library_assets():
     workflow = (WORKFLOWS / "hf-space.yml").read_text(encoding="utf-8")
 
     assert "unzip -o materials.zip" in workflow
+    assert "for attempt in $(seq 1 6); do" in workflow
+    assert "refusing to deploy an empty bookshelf" in workflow
     assert "for asset in books images; do" in workflow
     assert 'cp -r "$asset" "$TEMP_DIR/"' in workflow
